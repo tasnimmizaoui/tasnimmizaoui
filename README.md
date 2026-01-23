@@ -14,11 +14,11 @@
 
 ###
 
-<h2 align="left">Goals 🎯</h2>
+<h2 align="left">Goals </h2>
 
 ###
 
-<p align="left">Master cloud-native architecture and DevOps best practices ☁️<br><br>Build hands-on projects using AWS, Terraform, Kubernetes, Helm, and Go ⚡<br><br>Automate workflows and design scalable CI/CD pipelines 🔄<br><br>Contribute to innovative and evolving Solutions  📂</p>
+<p align="left">Master cloud-native architecture and DevOps best practices ☁️<br><br>Build hands-on projects using AWS, Terraform, Kubernetes, Helm, and Go <br><br>Automate workflows and design scalable CI/CD pipelines <br><br>Contribute to innovative and evolving Solutions  </p>
 
 ###
 
